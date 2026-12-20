@@ -52,7 +52,7 @@ if ok; then
 else
   mkdir -p "$MODEL"
   echo "[1/3] 目标目录 $MODEL"
-  echo "[2/3] 下载 $REPO（约 1.9 GB，断了重跑会续传）"
+  echo "[2/3] 下载 ${REPO}（约 1.9 GB，断了重跑会续传）"
   done_ok=0
   for endpoint in "${HF_ENDPOINT:-}" "https://hf-mirror.com" "https://huggingface.co"; do
     [ -n "$endpoint" ] || endpoint="https://huggingface.co"
